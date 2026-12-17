@@ -20,3 +20,9 @@ A contact's OOF is checked whenever she/he is added as a recipient during mail c
 
 ## Open Issues
 * When a user sends an email, his own OOF information is sent with the mail.
+
+## Acknowledgements
+
+The project has received funding from the European Union's Horizon 2020 research and innovation program under grant agreement No 101092990.
+
+See also https://nlnet.nl/project/StructuredEmail/
